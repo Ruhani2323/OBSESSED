@@ -1,0 +1,294 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fbf0dd;
+    color: #111411;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    min-height: 85px;
+    padding: 0 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #d8cdbb;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.navbar a {
+    color: #111411;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.nav-cta {
+    border-bottom: 1px solid #111411;
+    padding-bottom: 5px;
+}
+
+.beauty-hero {
+    min-height: 650px;
+    padding: 65px 8%;
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.hero-text h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(65px, 8vw, 112px);
+    line-height: 0.88;
+    font-weight: normal;
+    letter-spacing: -5px;
+}
+
+.hero-description {
+    max-width: 340px;
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 30px 0;
+    color: #555;
+}
+
+.explore-btn {
+    display: inline-block;
+    padding: 15px 22px;
+    background: #111411;
+    color: #fbf0dd;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.hero-image {
+    position: relative;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 510px;
+    object-fit: cover;
+}
+
+.hero-image span {
+    display: block;
+    text-align: right;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-top: 12px;
+}
+
+.beauty-intro {
+    background: #111411;
+    color: #fbf0dd;
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.beauty-intro p {
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 35px;
+}
+
+.beauty-intro h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 5vw, 65px);
+    line-height: 1.15;
+    font-weight: normal;
+}
+
+.beauty-intro i,
+.feature-text i {
+    font-weight: normal;
+}
+
+.beauty-collections {
+    padding: 100px 8%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    font-weight: normal;
+}
+
+.section-heading span {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.beauty-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.beauty-card img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-info {
+    padding-top: 18px;
+}
+
+.card-info span,
+.card-info p {
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.card-info h3 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: normal;
+    margin: 9px 0;
+}
+
+.beauty-feature {
+    background: #e9ddc9;
+    padding: 80px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 80px;
+}
+
+.feature-image img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+}
+
+.feature-text h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(40px, 5vw, 65px);
+    line-height: 1;
+    font-weight: normal;
+}
+
+.feature-text > p:not(.eyebrow) {
+    max-width: 350px;
+    font-size: 13px;
+    line-height: 1.9;
+    color: #555;
+    margin: 25px 0;
+}
+
+.feature-text a {
+    color: #111411;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #111411;
+    padding-bottom: 6px;
+}
+
+footer {
+    background: #111411;
+    color: #fbf0dd;
+    padding: 55px 8%;
+    text-align: center;
+}
+
+footer h2 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+}
+
+footer p {
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin: 12px 0 25px;
+}
+
+footer a {
+    color: #fbf0dd;
+    font-size: 10px;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 750px) {
+    .navbar {
+        padding: 20px 5%;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .beauty-hero,
+    .beauty-feature {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 55px 7%;
+    }
+
+    .hero-image img {
+        height: 400px;
+    }
+
+    .beauty-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .beauty-card img {
+        height: 430px;
+    }
+
+    .section-heading h2 {
+        font-size: 35px;
+    }
+
+    .beauty-collections {
+        padding: 70px 7%;
+    }
+
+    .feature-image img {
+        height: 380px;
+    }
+}
